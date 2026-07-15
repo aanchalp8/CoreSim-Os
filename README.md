@@ -19,3 +19,4 @@ A Java-based Operating System Simulator developed to demonstrate core Operating 
 ## Project Status
 
 🚧 Currently under development.
+This project is being developed incrementally to simulate key Operating System concepts using Java.
